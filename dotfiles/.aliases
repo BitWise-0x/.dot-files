@@ -59,9 +59,10 @@ update() {
     echo "==> App Store (mas)"
     mas upgrade
   fi
-  if command -v pnpm >/dev/null 2>&1; then
-    echo "==> pnpm"
-    pnpm self-update
+  # pnpm is a Corepack shim, which refuses `pnpm self-update`
+  if command -v corepack >/dev/null 2>&1; then
+    echo "==> pnpm (corepack)"
+    corepack install -g pnpm@latest
   fi
   echo "==> macOS software update (may prompt for a restart)"
   sudo softwareupdate -i -a

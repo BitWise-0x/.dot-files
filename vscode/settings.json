@@ -224,7 +224,6 @@
 		"**/.forgejo/workflows/*.yml",
 		"**/.forgejo/workflows/*.yaml",
 	],
-	"editor.minimap.enabled": false,
 	"prettier.requireConfig": true,
 	"editor.codeActionsOnSave": {
 		"source.fixAll.eslint": "explicit",
@@ -270,9 +269,11 @@
 	"python.analysis.diagnosticMode": "openFilesOnly",
 	"terminal.integrated.scrollback": 20000,
 	"workbench.diffEditorAssociations": {
-		"*.md": "vscode.markdown.editor",
+		"*.md": "vscode.markdown.preview.editor",
 	},
 	"security.allowedUNCHosts": ["nas"],
 	"powershell.promptToUpdatePowerShell": false,
 	"chat.permissions.default": "autoApprove",
+	"workbench.experimental.share.enabled": true,
+	"editor.minimap.enabled": false,
 }

@@ -46,7 +46,7 @@ brew "docker"
 # Docker CLI plugin for extended build capabilities with BuildKit
 brew "docker-buildx"
 # Bash, Zsh and Fish completion for Docker
-brew "docker-completion"
+brew "docker-completion", link: false
 # Isolated development environments using Docker
 brew "docker-compose"
 # Platform keystore credential helper for Docker
@@ -157,7 +157,9 @@ brew "wimlib"
 brew "woff2"
 # PDF viewer
 brew "xpdf", link: false
+# Hack patched with Nerd Fonts developer icons
 cask "font-hack-nerd-font"
+# Monospaced coding face with a tall lowercase and programming ligatures
 cask "font-jetbrains-mono"
 # Set of tools to manage resources and applications hosted on Google Cloud
 cask "gcloud-cli"
