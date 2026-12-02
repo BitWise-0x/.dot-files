@@ -3,7 +3,6 @@ anthropic.claude-code
 bagetx.inf
 benspaulding.procfile
 bierner.github-markdown-preview
-bierner.markdown-mermaid
 bierner.markdown-preview-github-styles
 bradlc.vscode-tailwindcss
 caarlos0.language-prometheus
