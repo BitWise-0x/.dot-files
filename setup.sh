@@ -170,6 +170,9 @@ brew_install gs
 brew_install docker
 brew_install docker-compose
 brew_install docker-completion
+# same completion files as docker; left linked, brew upgrade unlinks docker
+brew unlink docker-completion >/dev/null 2>&1 || true
+brew link docker >/dev/null 2>&1 || BREW_FAILURES+=("link docker")
 brew_install docker-buildx
 # Colima — lightweight VM for local Docker context (in lieu of Docker Desktop)
 brew_install colima
